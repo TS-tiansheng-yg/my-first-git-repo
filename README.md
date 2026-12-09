@@ -1,6 +1,9 @@
-﻿# git
+# my-first-git-repo
 
-我的第一个 Git 项目（由 DeepSeek Harness 初始化并推送到 GitHub）。
+我的第一个 Git 项目 —— 学习 git 的练习仓库。
+
+- 远程仓库：https://github.com/TS-tiansheng-yg/my-first-git-repo
+- 默认分支：`main`
 
 ## 目录说明
 
